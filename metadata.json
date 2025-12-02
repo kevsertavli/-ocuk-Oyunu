@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Eğlenceli Çocuk Dünyası",
+  "description": "5-6 yaş çocuklar için eğitici oyunlar, sesli etkileşim ve çizim araçları içeren renkli bir web uygulaması.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
